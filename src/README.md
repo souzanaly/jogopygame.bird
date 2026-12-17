@@ -33,7 +33,7 @@ A engine utilizada foi a biblioteca [Pygame](https://www.pygame.org/), desenvolv
 
 **Vídeo do jogo:** 
 
-[Adicionar link do vídeo demonstrativo aqui.]
+[Assistir ao vídeo do jogo](./Flappy%20Bird.mp4)
 
 **Como fazer para jogar?**
 
