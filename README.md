@@ -49,4 +49,4 @@ A engine utilizada foi a biblioteca [Pygame](https://www.pygame.org/), desenvolv
 
 ## Equipe
 
-- **Analy Souza de Lima** — [[Link do GitHub](INSERIR_LINK_DO_GITHUB)](https://github.com/souzanaly)
+- **Analy Souza de Lima** — [(INSERIR_LINK_DO_GITHUB)](https://github.com/souzanaly)
