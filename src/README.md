@@ -1,80 +1,52 @@
-Infoweb - ILP - 2026 - Projeto do Jogo Eletrônico
-Informações gerais
-Professor: L. A. Minora.
-Objetivo: Praticar os conteúdos estudados na disciplina por meio do desenvolvimento de um jogo eletrônico.
-Flappy Bird 🐦
-Resumo do jogo
+# Infoweb - ILP - 2026 - Projeto do jogo eletrônico
 
-O Flappy Bird é um jogo eletrônico em que o jogador controla um passarinho que precisa voar entre obstáculos representados por canos verdes. O objetivo é conseguir atravessar a maior quantidade possível de obstáculos sem colidir com eles ou sair dos limites da tela. A cada obstáculo ultrapassado, o jogador recebe um ponto, buscando alcançar a maior pontuação possível.
+## Informações gerais
 
-O jogo é do gênero arcade, com elementos de habilidade e reflexo. Sua principal metáfora é o voo de um pássaro que precisa desviar de obstáculos durante seu percurso. O jogador controla a altura do passarinho por meio de comandos de teclado, simulando o movimento de bater as asas para permanecer no ar.
+- **Público-alvo**: alunos da disciplina de **Introdução à Lógica e Programação (ILP)** do curso de [Infoweb](https://diatinf.ifrn.edu.br/cursos/tecnico-em-informatica-para-internet/) na [DIATINF](https://diatinf.ifrn.edu.br/) no [CNAT-IFRN](https://portal.ifrn.edu.br/campus/natalcentral/).
+- **Professor**: [L. A. Minora](https://github.com/leonardo-minora/).
+- **Objetivo**:
+  1. Praticar todos os elementos da disciplina na construção de um jogo eletrônico.
 
-O jogador ganha pontos sempre que consegue ultrapassar um conjunto de canos sem colidir. Por outro lado, perde quando o passarinho encosta nos canos ou ultrapassa os limites da tela, encerrando a partida e exibindo a tela de Game Over.
+---
 
-Design do jogo
-Referências visuais e telas
+## Flappy Bird 🐦
 
-O jogo possui três telas principais:
+### Resumo do jogo
 
-Menu inicial: apresenta o título do jogo, o personagem animado, uma breve instrução e o botão JOGAR.
-Tela de partida: apresenta o passarinho, os obstáculos, o cenário e a pontuação atual.
-Tela de Game Over: apresenta a mensagem de fim de jogo, a pontuação alcançada e as instruções para reiniciar ou sair.
-Elementos audiovisuais
+Flappy Bird é um jogo eletrônico no qual o jogador controla um passarinho que precisa atravessar obstáculos formados por canos verdes. O personagem se movimenta verticalmente de acordo com a gravidade e com os impulsos provocados pelo jogador. O objetivo é conseguir passar pelo maior número possível de obstáculos sem colidir com eles.
 
-Os elementos visuais do jogo foram desenvolvidos diretamente no código utilizando as ferramentas gráficas da biblioteca Pygame.
+O jogo pertence ao gênero arcade, caracterizado por partidas rápidas e desafios que exigem atenção e precisão. Sua proposta é testar a habilidade e o tempo de reação do jogador, utilizando uma mecânica simples: controlar o voo de um passarinho em um cenário com obstáculos que aparecem continuamente.
 
-O passarinho foi construído com formas geométricas, como círculos, elipses e polígonos. Os canos são representados por retângulos verdes, enquanto o cenário possui um fundo azul e nuvens brancas desenhadas com círculos.
+O jogador ganha pontos ao ultrapassar os canos sem colidir. A partida termina quando o passarinho toca em algum obstáculo ou ultrapassa os limites superior ou inferior da tela. Após o Game Over, o jogador pode iniciar uma nova partida.
 
-As cores, personagens e elementos gráficos foram definidos no próprio código, sem a utilização de sprites externos ou imagens baixadas da internet.
+### Design do jogo
 
-Jogabilidade
+O jogo possui uma interface simples e colorida, composta por três telas principais: menu inicial, tela da partida e tela de Game Over. O menu apresenta o título, um passarinho animado, um botão para iniciar e as instruções básicas. Durante a partida, são exibidos o personagem, os obstáculos e a pontuação. Na tela final, são apresentados o resultado e a opção de reiniciar.
 
-A jogabilidade consiste em controlar um passarinho que permanece em movimento vertical devido à ação da gravidade.
+Os elementos visuais foram desenvolvidos diretamente no código utilizando as ferramentas de desenho do Pygame. O passarinho, as nuvens, os canos, os botões e os demais elementos gráficos foram construídos por meio de formas geométricas, sem utilização de imagens externas.
 
-O jogador deve pressionar a tecla ESPAÇO para fazer o personagem subir e evitar que ele caia ou colida com os canos. Os obstáculos se movimentam horizontalmente da direita para a esquerda, criando o desafio de atravessar os espaços entre eles.
+A jogabilidade consiste em controlar o passarinho utilizando a tecla **ESPAÇO**. Ao pressioná-la, o personagem recebe um impulso para cima, enquanto a gravidade provoca sua descida continuamente. Os canos se movimentam da direita para a esquerda, aparecendo em diferentes alturas. O jogador precisa controlar o voo para atravessar os espaços entre os obstáculos e acumular pontos.
 
-A cada obstáculo ultrapassado, um ponto é adicionado à pontuação. Quando ocorre uma colisão ou o personagem sai dos limites da tela, a partida termina.
+A engine utilizada foi a biblioteca [Pygame](https://www.pygame.org/), desenvolvida para a criação de jogos utilizando a linguagem Python. Ela foi escolhida por permitir trabalhar com elementos gráficos, animações, eventos do teclado e mouse, movimentação de personagens, colisões e controle do tempo de execução do jogo.
 
-O jogo possui um menu inicial com botão para começar, uma tela de Game Over e a possibilidade de reiniciar a partida utilizando a tecla R.
+### Demo do jogo
 
-Engine utilizada
+**Vídeo do jogo:** 
 
-A engine utilizada no desenvolvimento foi a Pygame, uma biblioteca da linguagem Python voltada para a criação de jogos eletrônicos.
+[Adicionar link do vídeo demonstrativo aqui.]
 
-A escolha da Pygame ocorreu por sua facilidade de utilização e por permitir trabalhar com elementos importantes da programação, como estruturas condicionais, funções, variáveis, laços de repetição, eventos, colisões e movimentação de objetos.
+**Como fazer para jogar?**
 
-Além disso, a biblioteca permite desenvolver jogos em duas dimensões (2D), sendo adequada para a proposta do projeto e para a aplicação dos conhecimentos adquiridos na disciplina de Introdução à Lógica e Programação.
+1. Execute o arquivo `main.py` para iniciar o jogo.
+2. Na tela inicial, clique no botão **JOGAR** ou pressione a tecla **ESPAÇO**.
+3. Durante a partida, pressione **ESPAÇO** para fazer o passarinho voar.
+4. Desvie dos canos verdes para continuar jogando e acumular pontos.
+5. Evite colidir com os obstáculos ou ultrapassar os limites da tela.
+6. Quando aparecer a tela de Game Over, pressione **R** para iniciar uma nova partida.
+7. Para sair do jogo, pressione **ESC**.
 
-Demo do jogo
-Vídeo do jogo
+---
 
-[INSERIR LINK DO VÍDEO DEMONSTRATIVO]
+## Equipe
 
-Como jogar?
-Execute o arquivo main.py utilizando Python.
-No menu inicial, clique no botão JOGAR ou pressione ESPAÇO.
-Durante a partida, pressione ESPAÇO para fazer o passarinho voar.
-Desvie dos canos e tente conseguir a maior pontuação possível.
-Caso perca, pressione R para iniciar uma nova partida.
-Para sair do jogo, pressione ESC.
-
-Requisito: É necessário ter Python instalado e a biblioteca Pygame configurada.
-
-Para instalar a biblioteca, utilize o comando:
-
-bash
-pip install pygame
-
-
-Para executar o jogo:
-
-bash
-python main.py
-
-Equipe
-
-[INSERIR NOME DOS INTEGRANTES]
-
-Integrante 1: [Nome completo] — [Link do GitHub]
-Integrante 2: [Nome completo] — [Link do GitHub]
-Integrante 3: [Nome completo] — [Link do GitHub]
+- **Analy Souza de Lima** — [Link do GitHub](INSERIR_LINK_DO_GITHUB)
